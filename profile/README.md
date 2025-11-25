@@ -1,10 +1,9 @@
 # ProDevCollab
-A collaboration of passionate Java developers building real-world projects.
+A collaboration of passionate professional developers building real-world projects.
 
 ## What We Build
 - Java backend apps
-- Spring Boot projects
 - Microservices
 - APIs
-- Full Stack apps
+- Full Stack apps  
 and more
